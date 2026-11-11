@@ -1,4 +1,4 @@
-const API_URL = process.env.TEACHER_API_URL || "https://schoolbackend-7n8a.onrender.com/api";
+const API_URL = process.env.TEACHER_API_URL || "https://schoolbackend-gilt.vercel.app/api";
 
 export const TEACHER_AUTH_HEADER = "authorization";
 export const TEACHER_TENANT_HEADER = "x-tenant-id";
